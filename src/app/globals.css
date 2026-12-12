@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --sig-script: "Brush Script MT", "Segoe Script", "Apple Chancery", cursive;
+  --sig-serif: Georgia, "Times New Roman", serif;
+  --sig-modern: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sig-font-script {
+  font-family: var(--sig-script);
+}
+
+.sig-font-serif {
+  font-family: var(--sig-serif);
+  font-style: italic;
+}
+
+.sig-font-modern {
+  font-family: var(--sig-modern);
+  font-style: italic;
+  letter-spacing: 0.4px;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .app-shell-print {
+    max-width: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+}
